@@ -14,4 +14,5 @@ The `Frontend User Interface`, which can be accessed at `http://monitor.sousys.c
 
 The `Central Server` is the server that stores all user's information and manages websocket. As a user, you don't need to care about this part.
 
-You will need to download and run the `Backend Metrics Report` at the Linux machine that you want to monitor.
+You will need to download and run the `Backend Metrics Report` at the Linux machine that you want to monitor. 
+`git clone `
