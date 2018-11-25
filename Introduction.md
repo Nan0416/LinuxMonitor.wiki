@@ -30,3 +30,4 @@ Modify the username and password in order to use your own account.
 
 
 ## Architecture
+![](https://github.com/Nan0416/LinuxMonitor/blob/master/architecture.png?raw=true)
