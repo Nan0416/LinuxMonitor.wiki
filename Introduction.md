@@ -10,15 +10,23 @@ LinuxMonitor involves three parts
 * Central Server
 * Backend Metrics Report
 
-The `Frontend User Interface`, which can be accessed at `http://monitor.sousys.com`, is a web application that allows user to manage and monitor target machines. Go to `http://monitor.sousys.com`, you will need to register an account in order to use this application. Currently, the website is hosted without HTTPS enabled, so your browser may warn you about this issue. If you worry about security, I provide a public account `username: public`, `password: Hello12345` for you to explore this application. Once login, go to the `Target` page to add your targets.
+The `Frontend User Interface`, which can be accessed at `http://monitor.sousys.com`, is a web application that allows user to manage and monitor target machines. Go to `http://monitor.sousys.com`, you will need to register an account in order to use this application. Currently, the website is hosted without HTTPS enabling, so your browser may warn you about this issue. If you worry about security, I provide a public account `username: test123`, `password: Hello12345` for you to explore this application. Once login, go to the `Target` page to add your targets.
 
 The `Central Server` is the server that stores all user's information and manages websocket. As a user, you don't need to care about this part.
 
-You will need to download and run the `Backend Metrics Report` at the Linux machine that you want to monitor. The backend is developed with Node.js so make sure Node.js is installed before doing the following.
-
+You will need to download and run the `Backend Metrics Report` at the Linux machines that you want to monitor. The backend is developed with Node.js so make sure Node.js is installed before doing the following. Moreover, you will need to modify the username and password in the `backend/user_secret.js` file if you want to use your own account. 
+   
     git clone https://github.com/Nan0416/LinuxMonitor.git
     cd backend
     npm install -s
-    node index.js -n TARGET_NAME -p PORT_NUMBER
-
+    node index.js --name TARGET_NAME --port PORT_NUMBER
 The `TARGET_NAME` and `PORT_NUMBER` must be same as you specify at the web panel.
+
+Modify the username and password in order to use your own account.
+
+    #backend/user_secret.js example
+    const username = "test123";
+    const password = "Hello12345"
+
+
+## Architecture
