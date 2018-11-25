@@ -32,6 +32,6 @@ Modify the username and password in order to use your own account.
 ## Architecture
 ![](https://github.com/Nan0416/LinuxMonitor/blob/master/architecture.png?raw=true)
 
-When a user goes to the frontend webpage, a WebSocket will be established. The WebSocket is used by the central server to notify the state change of any monitored targets. For example, when a backend target starts running, it will first report to the central server. And then the central server will use the WebSocket to notify the user.
+When a user goes to the frontend webpage, a websocket will be established. The websocket is used by the central server to notify the state change of any monitored targets. For example, when a backend target starts running, it will first report to the central server. And then the central server will use the WebSocket to notify the user.
 
 The browser directly communicates with the backend targets, so each target should have a public IP. If your target machine cannot access a public IP, one solution is to configure your router's NAT.
