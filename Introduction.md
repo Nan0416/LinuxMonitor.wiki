@@ -1,7 +1,7 @@
 # LinuxMonitor
-LinuxMonitor is a web based linux monitoring application. (_This application is developed as Gatech CS6235 class project._)
+LinuxMonitor is a web-based Linux monitoring application. (_This application is developed as Gatech CS6235 class project._)
 * Multi-target monitoring. Allow monitoring multiple targets at the same time. Good at today's cloud environments.
-* Real-time monitoring. Utilize `WebSocket` as the communication bridge between the frontend and backend. It allows a real-time monitoring with less network traffic and other performance cost.
+* Real-time monitoring. Utilize `WebSocket` as the communication bridge between the frontend and backend. It allows a real-time monitoring with less network traffic and other performance costs.
 
 
 ## How to use
@@ -10,7 +10,7 @@ LinuxMonitor involves three parts
 * Central Server
 * Backend Metrics Report
 
-The `Frontend User Interface`, which can be accessed at `http://monitor.sousys.com`, is a web application that allows user to manage and monitor target machines. Go to `http://monitor.sousys.com`, you will need to register an account in order to use this application. Currently, the website is hosted without HTTPS enabling, so your browser may warn you about this issue. If you worry about security, I provide a public account `username: test123`, `password: Hello12345` for you to explore this application. Once login, go to the `Target` page to add your targets.
+The `Frontend User Interface`, which can be accessed at `http://monitor.sousys.com`, is a web application that allows users to manage and monitor target machines. Go to `http://monitor.sousys.com`, you will need to register an account in order to use this application. Currently, the website is hosted without HTTPS enabling, so your browser may warn you about this issue. If you worry about security, I provide a public account `username: test123`, `password: Hello12345` for you to explore this application. Once login, go to the `Target` page to add your targets.
 
 The `Central Server` is the server that stores all user's information and manages websocket. As a user, you don't need to care about this part.
 
@@ -32,6 +32,6 @@ Modify the username and password in order to use your own account.
 ## Architecture
 ![](https://github.com/Nan0416/LinuxMonitor/blob/master/architecture.png?raw=true)
 
-When a user go to the frontend webpage, a WebSocket will be established. The WebSocket is used by the central server to notify the state change of any monitored targets. For example, when a backend target start running, it will first report to the central server. And then the central server will use the WebSocket to notify the user.
+When a user goes to the frontend webpage, a WebSocket will be established. The WebSocket is used by the central server to notify the state change of any monitored targets. For example, when a backend target starts running, it will first report to the central server. And then the central server will use the WebSocket to notify the user.
 
-The browser directly communicate with the backend targets, so each target should have a public IP. If your target machine cannot access a public IP, one solution is to configure your router's NAT.
+The browser directly communicates with the backend targets, so each target should have a public IP. If your target machine cannot access a public IP, one solution is to configure your router's NAT.
